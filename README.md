@@ -2,12 +2,12 @@
 
 **Use it here: [localaiscout.com/can-i-run-it](https://localaiscout.com/can-i-run-it/)**
 
-Can I Run It? is a free calculator from [Local AI Scout](https://localaiscout.com/). Pick your device and how much memory it has, and it lists the local AI models that fit, with the top match first. It runs in your browser and sends nothing anywhere. There is no sign-up.
+Can I Run It? is a free calculator from [Local AI Scout](https://localaiscout.com/). Pick your device and how much memory it has, and it lists the local AI models that fit, with the top match first. The calculation runs in your browser. There is no sign-up.
 
 ## What it covers
 
 - **Devices:** Macs with Apple silicon, Windows or Linux PCs with a graphics card, PCs without one, phones and the Raspberry Pi.
-- **Models:** 41 local models on 17 December 2026, from about 1 GB downloads such as Llama 3.2 1B up to giants such as Kimi K3.1 Pro. Each one links to a setup guide on Local AI Scout.
+- **Models:** 41 local models on December 17, 2026, from about 1 GB downloads such as Llama 3.2 1B up to giants such as Kimi K3.1 Pro. Each one links to a setup guide on Local AI Scout.
 - **Tasks:** filter by chat, coding, documents and PDFs, vision, or fast and lightweight models.
 - **Chat length:** a short chat (4K tokens), a normal chat (8K) or a long document (32K).
 - **Presets:** one tap for common machines, such as a 16 GB Mac, a 24 GB M5 MacBook Air or a Raspberry Pi 5 with 8 GB.
